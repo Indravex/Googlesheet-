@@ -1,0 +1,17 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Google credentials
+src/main/resources/credentials/
+**/google-credentials.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
